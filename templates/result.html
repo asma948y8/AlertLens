@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+
+    <div class="logo">
+        🛡 AlertLens
+    </div>
+
+    <div class="menu">
+        <a href="/">Home</a>
+        <a href="/history">History</a>
+        <a href="/about">About</a>
+    </div>
+
+</nav>
+
+<div class="container">
+
+    <h1>Analysis Result</h1>
+
+    <div class="card">
+
+        <h2>🚨 Threat</h2>
+        <p>{{ result.threat }}</p>
+
+        <hr>
+
+        <h2>🔥 Severity</h2>
+        <p>{{ result.severity }}</p>
+
+        <hr>
+
+        <h2>📊 Risk Score</h2>
+
+        <div class="progress">
+            <div class="progress-bar" style="width: {{ result.risk }}"></div>
+        </div>
+
+        <p>{{ result.risk }}</p>
+
+        <hr>
+
+        <h2>🗂 MITRE ATT&CK</h2>
+        <p>{{ result.mitre }}</p>
+
+    </div>
+
+    <a class="back-btn" href="/">
+        ⬅ Analyze Another Alert
+    </a>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,100 @@
+[
+    {
+        "id": 1,
+        "threat": "Brute Force",
+        "severity": "High",
+        "risk": "85%",
+        "mitre": "T1110 - Brute Force"
+    },
+    {
+        "id": 2,
+        "threat": "Brute Force",
+        "severity": "High",
+        "risk": "85%",
+        "mitre": "T1110 - Brute Force"
+    },
+    {
+        "id": 3,
+        "threat": "Brute Force",
+        "severity": "High",
+        "risk": "85%",
+        "mitre": "T1110 - Brute Force"
+    },
+    {
+        "id": 4,
+        "threat": "Cross-Site Scripting (XSS)",
+        "severity": "Medium",
+        "risk": "70%",
+        "mitre": "T1059 - Command and Scripting Interpreter"
+    },
+    {
+        "id": 5,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 6,
+        "threat": "Brute Force",
+        "severity": "High",
+        "risk": "85%",
+        "mitre": "T1110 - Brute Force"
+    },
+    {
+        "id": 7,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 8,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 9,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 10,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 11,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 12,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 13,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    },
+    {
+        "id": 14,
+        "threat": "SQL Injection",
+        "severity": "Critical",
+        "risk": "98%",
+        "mitre": "T1190 - Exploit Public-Facing Application"
+    }
+]

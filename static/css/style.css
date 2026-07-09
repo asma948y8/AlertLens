@@ -1,0 +1,301 @@
+/* =========================
+   AlertLens Modern Light Theme
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #ffffff, #f7fbff);
+    color: #334155;
+}
+
+/* Navigation */
+
+nav {
+    width: 90%;
+    max-width: 1100px;
+    margin: 24px auto;
+    padding: 18px 32px;
+    background: #ffffff;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 8px 24px rgba(59, 130, 246, .08);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: #5B8DEF;
+}
+
+.menu {
+    display: flex;
+    gap: 24px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #64748B;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.menu a:hover {
+    color: #5B8DEF;
+}
+
+/* Main Container */
+
+.container {
+    width: 880px;
+    max-width: 94%;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 28px;
+    padding: 42px;
+    box-shadow: 0 12px 35px rgba(59, 130, 246, .08);
+}
+
+/* Titles */
+
+h1 {
+    text-align: center;
+    color: #4F7DF3;
+    font-size: 42px;
+    margin-bottom: 14px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748B;
+    line-height: 1.8;
+    margin-bottom: 34px;
+}
+
+/* Features */
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.feature {
+    background: #F8FAFF;
+    border: 1px solid #E5EDFF;
+    border-radius: 18px;
+    padding: 18px 24px;
+    color: #4F7DF3;
+    font-weight: 700;
+    transition: .25s;
+}
+
+.feature:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(59, 130, 246, .08);
+}
+
+/* Textarea */
+
+textarea {
+    width: 100%;
+    height: 220px;
+    padding: 18px;
+    border: none;
+    border-radius: 18px;
+    background: #FCFDFF;
+    box-shadow: inset 0 0 0 2px #DCE8FF;
+    outline: none;
+    resize: none;
+    font-size: 16px;
+}
+
+textarea:focus {
+    box-shadow: 0 0 0 4px rgba(91, 141, 239, .18);
+}
+
+/* File Upload */
+
+input[type="file"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: 2px dashed #C9DAFF;
+    border-radius: 16px;
+    background: #FCFDFF;
+}
+
+input[type="file"]::file-selector-button {
+    background: #5B8DEF;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    margin-right: 14px;
+    cursor: pointer;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    margin-top: 24px;
+    padding: 16px;
+    border: none;
+    border-radius: 16px;
+    background: linear-gradient(90deg, #5B8DEF, #8BB6FF);
+    color: white;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* Result Card */
+
+.card {
+    background: #FCFDFF;
+    border: 1px solid #E5EDFF;
+    border-radius: 22px;
+    padding: 32px;
+}
+
+.card h2 {
+    color: #4F7DF3;
+    margin-bottom: 8px;
+}
+
+.card p {
+    line-height: 1.8;
+}
+
+/* Divider */
+
+hr {
+    border: none;
+    border-top: 1px solid #EDF2F7;
+    margin: 18px 0;
+}
+
+/* Progress */
+
+.progress {
+    height: 14px;
+    background: #E5E7EB;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #5B8DEF, #8BB6FF);
+}
+
+.progress-bar.purple {
+    background: linear-gradient(90deg, #A78BFA, #C4B5FD);
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    margin-top: 28px;
+    border-collapse: collapse;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+th {
+    background: #5B8DEF;
+    color: white;
+    padding: 16px;
+}
+
+td {
+    padding: 16px;
+    text-align: center;
+    border-bottom: 1px solid #EDF2F7;
+}
+
+tr:hover td {
+    background: #F8FAFF;
+}
+
+/* Buttons */
+
+.back-btn,
+.delete-btn {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 13px 26px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: white;
+    font-weight: 700;
+}
+
+.back-btn {
+    background: #5B8DEF;
+}
+
+.back-btn:hover {
+    background: #4F7DF3;
+}
+
+.delete-btn {
+    background: #F87171;
+    margin-right: 10px;
+}
+
+.delete-btn:hover {
+    background: #EF4444;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    button,
+    .back-btn,
+    .delete-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}

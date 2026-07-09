@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlertLens - Security Alert Analyzer</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">
+        🛡 AlertLens
+    </div>
+
+    <div class="menu">
+        <a href="/">Home</a>
+        <a href="/history">History</a>
+        <a href="/about">About</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1>Analyze Security Alerts</h1>
+
+    <p class="subtitle">
+        Paste a security log or upload a log file to detect cyber threats and assess the associated risk.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            ⚡
+            <span>Fast Analysis</span>
+        </div>
+
+        <div class="feature">
+            🛡
+            <span>Threat Detection</span>
+        </div>
+
+        <div class="feature">
+            📊
+            <span>Risk Assessment</span>
+        </div>
+
+    </div>
+
+    <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+        <textarea
+            name="log"
+            rows="10"
+            placeholder="Paste your security log here..."></textarea>
+
+        <br><br>
+
+        <input
+            type="file"
+            name="logfile"
+            accept=".txt,.log">
+
+        <br><br>
+
+        <button type="submit">
+            Analyze Alert
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+
+</html>
